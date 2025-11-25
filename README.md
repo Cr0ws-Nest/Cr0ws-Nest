@@ -12,8 +12,8 @@
 \\___[ Making my life easier by automating basic IOC enrichment and resource discovery.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\\\_ `Python`
 
-- `💡` **`Training interns with the CSFI`**<br>
-\\___[ Leading intern teams into the world of CTI.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\\\_ `CTI`, `OSINT`
+- `💡` **`Expanding digital forensics home lab`**<br>
+\\___[ Virtualization and hardware based home lab for acquisitions and analysis.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\\\_ `Digital forensics`, `Malware analysis`
 
 ⭐ **Certifications**: `GCFA`, `GCIH`, `BTL1`, `GSEC`, `Security+`, `CCNA`, `GFACT`
