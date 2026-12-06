@@ -12,8 +12,9 @@
 \\___[ Making my life easier by automating basic IOC enrichment and resource discovery.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\\\_ `Python`
 
-- `💡` **`Expanding digital forensics home lab`**<br>
-\\___[ Virtualization and hardware based home lab for acquisitions and analysis.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\\\_ `Digital forensics`, `Malware analysis`
+- `💡` **`Getting back into CTFs`**<br>
+\\___[ Hands on experience with NCL this year was amazing.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\\\_ `OSINT`, `Web Exploitation`
 
 ⭐ **Certifications**: `GCFA`, `GCIH`, `BTL1`, `GSEC`, `Security+`, `CCNA`, `GFACT`
+⭐ **NCL 2026 Score Report**: `https://cyberskyline.com/report/FGVLGGF43XW1`
