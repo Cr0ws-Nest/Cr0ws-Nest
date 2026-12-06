@@ -16,5 +16,5 @@
 \\___[ Hands on experience with NCL this year was amazing.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\\\_ `OSINT`, `Web Exploitation`
 
-⭐ **Certifications**: `GCFA`, `GCIH`, `BTL1`, `GSEC`, `Security+`, `CCNA`, `GFACT`
+⭐ **Certifications**: `GCFA`, `GCIH`, `BTL1`, `GSEC`, `Security+`, `CCNA`, `GFACT`<br>
 ⭐ **NCL 2026 Score Report**: `https://cyberskyline.com/report/FGVLGGF43XW1`
